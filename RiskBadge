@@ -9,7 +9,7 @@ const RiskBadge = ({ score }) => {
   const [label, style] = getRisk();
 
   return (
-    <span className={`rounded-full px-333 py-1 text-xs font-semibold ${style}`}>
+    <span className={`rounded-full px-33 py-1 text-xs font-semibold ${style}`}>
       {label} · {score}
     </span>
   );
